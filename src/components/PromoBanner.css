@@ -1,0 +1,9 @@
+.promo-banner {
+  width: 102%;
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 2px;
+  font-weight: bold;
+  margin-bottom: 20px; /* space between the banner and the main content */
+}

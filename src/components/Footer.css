@@ -1,0 +1,10 @@
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  background-color: #080808;
+  color: #fcfafa;
+  
+  bottom: 0;
+  left: 0;
+}

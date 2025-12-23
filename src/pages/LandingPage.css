@@ -1,0 +1,66 @@
+/* General page container to center everything */
+.landing-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Main content wrapper for the two columns */
+.main-container {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* Left column for the menu image */
+.left-column {
+  flex: 1; /* This will make the left column take up 1 part of the available space */
+  text-align: center;
+}
+
+.menu-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.right-column-container { 
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ffffff; 
+  padding: 20px; 
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .landing-page {
+    padding: 10px; /* Reduce padding on smaller screens */
+  }
+
+  .main-container {
+    flex-direction: column; /* Stacks columns vertically */
+    gap: 10px; /* Reduces the gap between stacked columns */
+    align-items: center; /* Centers items */
+  }
+
+  .left-column,
+  .right-column-container {
+    flex: none; /* Disables flexbox sizing, making them full width */
+    width: 100%; /* Ensures they take up the full width */
+  }
+}
+
+/* Remove or reset individual component styles inside the right column */
+.form-section, .list-section, .bill-section {
+  background: none;
+  padding: 0;
+  box-shadow: none;
+}

@@ -1,0 +1,36 @@
+.message-banner {
+  width: 102%;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  position: relative;
+  display: flex; /* align the message and button */
+  justify-content: center; /* Center the content horizontally */
+  align-items: center; /* Center the content vertically */
+}
+
+.success {
+  background-color: #28a745; 
+}
+
+.error {
+  background-color: #dc3545; 
+}
+
+.close-button {
+  background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent */
+  border: 1px solid white; /*border to create the box */
+  border-radius: 4px; /*rounded corners */
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+  width: 25px; 
+  height: 25px; 
+  display: flex; /*for the button content */
+  justify-content: center;
+  align-items: center;
+  margin-left: 10px; /*space between the message and the button */
+}
